@@ -1,0 +1,1 @@
+https://fedoramagazine.org/install-fedora-remotely-using-live-media/
